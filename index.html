@@ -415,7 +415,49 @@
     </header>
 
     <!-- =========================================================
-         SECTION 2: INTERACTIVE SOLAR PANEL ZONE
+         SECTION 2: THANK-YOU MESSAGE & ROSTER
+         ========================================================= -->
+    <section class="kawaii-card p-5 sm:p-6 bg-white relative">
+      <!-- Cute Plug & Wire Accent Top-Left -->
+      <div class="flex items-center justify-center gap-2 mb-3">
+        <span class="text-xl">🔌</span>
+        <span class="text-sm font-black tracking-widest text-[#1C7ED6] uppercase">THANK YOU MESSAGE</span>
+        <span class="text-xl">⚡</span>
+      </div>
+
+      <!-- Dashed-border Message Card -->
+      <div class="bg-[#FFF9E6] border-[3px] border-dashed border-[#F59F00] rounded-2xl p-4 sm:p-5 text-center leading-relaxed text-[15px] sm:text-base font-bold text-[#2B3445] space-y-1.5 mb-6">
+        <p>衷心感謝大家一路上的支援與關照！</p>
+        <p>承蒙各位長官與同仁的提攜指導與滿滿『電力』應援，</p>
+        <p>讓我順利迎來升遷的新里程碑！</p>
+        <p class="text-[#099268] font-black pt-1">未來繼續並肩前行，電力滿格、空調順風、再創佳績！</p>
+      </div>
+
+      <!-- Electrical Nameplate / Circuit Plaque -->
+      <div class="relative bg-[#F1F3F5] border-[3px] border-[#2B3445] rounded-2xl p-4 sm:p-5">
+        <!-- Corner Bolts -->
+        <span class="absolute top-2.5 left-2.5 w-3 h-3 rounded-full bg-[#CED4DA] border-2 border-[#2B3445]"></span>
+        <span class="absolute top-2.5 right-2.5 w-3 h-3 rounded-full bg-[#CED4DA] border-2 border-[#2B3445]"></span>
+        <span class="absolute bottom-2.5 left-2.5 w-3 h-3 rounded-full bg-[#CED4DA] border-2 border-[#2B3445]"></span>
+        <span class="absolute bottom-2.5 right-2.5 w-3 h-3 rounded-full bg-[#CED4DA] border-2 border-[#2B3445]"></span>
+
+        <!-- Department Header -->
+        <div class="text-center mb-4">
+          <div class="inline-block bg-[#2B3445] text-[#FFD43B] font-black text-base sm:text-lg px-5 py-1.5 rounded-full tracking-wider shadow-[0_3px_0_#4DABF7]">
+            電力空調規劃設計處 敬贈
+          </div>
+          <p class="text-xs text-[#495057] font-bold mt-2">✨ 點擊名字可以幫同仁充個電喔！</p>
+        </div>
+
+        <!-- 13 Colleagues Pill Grid (100% exact spelling verified) -->
+        <div id="roster-grid" class="flex flex-wrap justify-center gap-2 sm:gap-2.5">
+          <!-- Populated cleanly via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3: INTERACTIVE SOLAR PANEL ZONE
          ========================================================= -->
     <section class="kawaii-card overflow-hidden">
       <!-- Title Bar -->
@@ -503,48 +545,6 @@
         <p id="power-teaser-text" class="text-xs font-black text-center text-[#1C7ED6] mt-2">
           點擊太陽或太陽能板發電！充到 1000% 解鎖神秘彩蛋 🔒
         </p>
-      </div>
-    </section>
-
-    <!-- =========================================================
-         SECTION 3: THANK-YOU MESSAGE & ROSTER
-         ========================================================= -->
-    <section class="kawaii-card p-5 sm:p-6 bg-white relative">
-      <!-- Cute Plug & Wire Accent Top-Left -->
-      <div class="flex items-center justify-center gap-2 mb-3">
-        <span class="text-xl">🔌</span>
-        <span class="text-sm font-black tracking-widest text-[#1C7ED6] uppercase">THANK YOU MESSAGE</span>
-        <span class="text-xl">⚡</span>
-      </div>
-
-      <!-- Dashed-border Message Card -->
-      <div class="bg-[#FFF9E6] border-[3px] border-dashed border-[#F59F00] rounded-2xl p-4 sm:p-5 text-center leading-relaxed text-[15px] sm:text-base font-bold text-[#2B3445] space-y-1.5 mb-6">
-        <p>衷心感謝大家一路上的支援與關照！</p>
-        <p>承蒙各位長官與同仁的提攜指導與滿滿『電力』應援，</p>
-        <p>讓我順利迎來升遷的新里程碑！</p>
-        <p class="text-[#099268] font-black pt-1">未來繼續並肩前行，電力滿格、空調順風、再創佳績！</p>
-      </div>
-
-      <!-- Electrical Nameplate / Circuit Plaque -->
-      <div class="relative bg-[#F1F3F5] border-[3px] border-[#2B3445] rounded-2xl p-4 sm:p-5">
-        <!-- Corner Bolts -->
-        <span class="absolute top-2.5 left-2.5 w-3 h-3 rounded-full bg-[#CED4DA] border-2 border-[#2B3445]"></span>
-        <span class="absolute top-2.5 right-2.5 w-3 h-3 rounded-full bg-[#CED4DA] border-2 border-[#2B3445]"></span>
-        <span class="absolute bottom-2.5 left-2.5 w-3 h-3 rounded-full bg-[#CED4DA] border-2 border-[#2B3445]"></span>
-        <span class="absolute bottom-2.5 right-2.5 w-3 h-3 rounded-full bg-[#CED4DA] border-2 border-[#2B3445]"></span>
-
-        <!-- Department Header -->
-        <div class="text-center mb-4">
-          <div class="inline-block bg-[#2B3445] text-[#FFD43B] font-black text-base sm:text-lg px-5 py-1.5 rounded-full tracking-wider shadow-[0_3px_0_#4DABF7]">
-            電力空調規劃設計處 敬贈
-          </div>
-          <p class="text-xs text-[#495057] font-bold mt-2">✨ 點擊名字可以幫同仁充個電喔！</p>
-        </div>
-
-        <!-- 13 Colleagues Pill Grid (100% exact spelling verified) -->
-        <div id="roster-grid" class="flex flex-wrap justify-center gap-2 sm:gap-2.5">
-          <!-- Populated cleanly via JS -->
-        </div>
       </div>
     </section>
 
